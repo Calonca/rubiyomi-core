@@ -1,0 +1,21 @@
+[package]
+name = "word-parser-tools"
+description = "Builds the word parser's dictionary, tries the parser from the command line, tunes and measures it."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+word-parser = { path = "../word-parser" }
+serde_json = "1"
+sha2 = "0.10"
+
+[lints]
+workspace = true
